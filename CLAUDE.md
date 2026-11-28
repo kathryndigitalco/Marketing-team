@@ -14,6 +14,15 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 - The main goal of all content is to **collect leads**, who become **buyers, then distributors**.
 - Every week of content should move people toward that, not just build likes or feelings.
 
+**How leads are collected**
+- **Comment a keyword → Kath DMs them.** Use one clear keyword per post (e.g. "Comment SLOW").
+- **Webinar sign-up link.** [Kath: webinar name and sign-up link]. Never invent a webinar date, title or link.
+
+**How much each channel sells**
+- **Page:** business-forward. Educational posts with a keyword CTA or the webinar link.
+- **Profile:** warm, personal Taglish with only *light* hints about the business. No hard selling.
+  - Exception: **Wednesday** (Winsday day) can carry a direct, soft invite, e.g. "DM me if you're curious what I'm building."
+
 ## Positioning: credible, not oversharing
 - Kath wants to be seen as **credible**. Don't overshare her private thoughts, doubts or struggles.
 - Personal moments are fine when they serve a clear lesson or a business point. The post should leave the reader trusting her judgment, not worrying about her.
