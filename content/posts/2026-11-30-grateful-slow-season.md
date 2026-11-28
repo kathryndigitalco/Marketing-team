@@ -4,46 +4,49 @@
 **Pillar:** The Dual Life
 **Format:** Photo post caption
 **Theme of the week:** You can be successful and slow.
+**CTA:** Soft engagement only (comment what you're grateful for). Light KDC hint, no keyword, no link.
 
 ## Questions for Kath
-- [Kath: photo] Which photo from the long weekend feels true to "a lot to be grateful for"? Anything real works, nothing staged. The caption doesn't describe the photo, so any true photo fits.
+- [Kath: photo] Which photo from the long weekend feels true? Family, the table, a quiet moment. Nothing staged. The caption doesn't describe the photo, so any true one fits.
+- [Kath: KDC line] Is this how you want to mention KDC? "At 'yung extra oras, napupunta rin sa something I'm building. Steady lang." Reword it if it doesn't sound like you.
 - [Kath: quick read-through] Does the Tagalog sound like you? Change any line that doesn't.
 
 ## Hooks
 
-1. **Vulnerability** ★: "Hindi ko dapat inaamin 'to publicly, pero on and off ako sa business ko this year."
-2. **Vulnerability:** "Walang nagkukuwento tungkol sa part ng adjusting na hindi nakikita."
-3. **Contrarian:** "Finishing the year strong doesn't have to mean doing more. Para sa akin, it means not faking it."
+1. **Contrarian** ★: "Hindi kailangang mabilis para maging successful."
+2. **Vulnerability (light):** "Walang nagkukuwento tungkol sa part ng pagpapalit ng schedule na hindi nakikita."
+3. **Curiosity:** "Nagpalit ako ng work schedule. Ito ang ginawa ko sa extra time."
 
-★ Why #1: It's the most honest admission of the three, and people who know her will stop for it. It also sets up the gratitude turn without sounding like a "how I crushed 2026" post.
+★ Why #1: It states the week's theme with quiet confidence, so she reads as someone who chose her pace, not someone explaining it.
 
 ## Final caption
 
-Hindi ko dapat inaamin 'to publicly, pero on and off ako sa business ko this year.
+Hindi kailangang mabilis para maging successful.
 
-Pero ang dami ko pa ring ipinagpapasalamat.
+Ngayong after Thanksgiving, ang dami kong ipinagpapasalamat.
 
-These past months, nagkaroon ng transition sa schedule ko. Adjustments dito, adjustments doon. Good thing naman siya, kasi lumuluwag nang konti ang oras ko.
+Isa na diyan ang bagong work schedule ko. Good change siya. Lumuwag ang oras ko.
 
-Pero hindi lang pala logistics 'yun. May mga adjustments na hindi nakikita. 'Yung pag-adjust ng sarili mo, hindi lang ng calendar mo.
+Syempre, may adjustments dito at doon. 'Yung maliliit na pag-aayos na walang nakakakita.
 
-So I'm finding my footing again. Slowly.
+Normal 'yun. Part 'yun ng pagbuo ng buhay na gusto mo.
 
-At mas pipiliin kong ingatan ang sanity ko kaysa mag-fake ng productivity at progress.
+Kaya ngayong downtime, pinili ko ang family time.
 
-Kaya ngayong downtime, time with family muna. Honestly, may konting guilt pa rin minsan. Pero mas kalmado na ako. Mas sigurado na tama 'yung mga desisyon ko for us right now.
+Kalmado ako. Sigurado ako na tama ang mga desisyon ko para sa pamilya namin ngayon.
 
-Finishing the year strong, in my own way.
+At 'yung extra oras, napupunta rin sa something I'm building. Steady lang.
 
-Kung slow din ang season mo ngayon, hindi ka nag-iisa. You can be successful and slow.
+Para sa mga kapwa ko working moms: you can be successful and slow.
 
-Comment "grateful" and share one thing you're thankful for this year. Kahit maliit, kasama 'yan.
+Ikaw, ano ang ipinagpapasalamat mo this year? Share mo sa comments. Kahit maliit, kasama 'yan.
 
 ## Self-check
-- [x] Only Kath's real experience (her Nov 28 notes). No invented Thanksgiving details, people, or scenes.
-- [x] Proof through process (still showing up, protecting her sanity), no results or income claims
+- [x] Only Kath's real experience (her Nov 28 answers). No invented Thanksgiving details, people, or scenes.
+- [x] Credible, not oversharing: no "on and off," no "finding my footing," no guilt line, nothing unsure. The schedule change is a good thing and her pace is a choice.
+- [x] Proof through process (a deliberate decision, steady building), no results or income claims
 - [x] Short sentences, no hype words
-- [x] Says who it's for: anyone whose season is slow right now
-- [x] Guilt is mentioned lightly; the full story is saved for Thursday
-- [x] Hook passes the scroll test: an honest admission from someone they know
-- About 150 words. Winsday left out to keep the post to one idea.
+- [x] Says who it's for: fellow working moms
+- [x] Light hint only: one KDC line, no keyword, no link, no hard sell
+- [x] Hook passes the scroll test: a calm, confident counter to "do more"
+- About 110 words.
