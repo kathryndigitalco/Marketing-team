@@ -9,6 +9,16 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 - Runs the **Dual System** framework (8 steps, "Name the Shrink → Own It Then Teach It") and a community called **Heartwarmers**, with a weekly Wednesday accountability Live called **Winsday**.
 - Her WHY: days free from stress, especially financial stress, with time to make memories with her family.
 
+## The business goal
+- KDC is a **high-ticket affiliate business**.
+- The main goal of all content is to **collect leads**, who become **buyers, then distributors**.
+- Every week of content should move people toward that, not just build likes or feelings.
+
+## Positioning: credible, not oversharing
+- Kath wants to be seen as **credible**. Don't overshare her private thoughts, doubts or struggles.
+- Personal moments are fine when they serve a clear lesson or a business point. The post should leave the reader trusting her judgment, not worrying about her.
+- Avoid admissions that make her look unsure of her own business (e.g. "I was on and off with my business").
+
 ## Audience: the "quiet builder"
 Immigrant moms (mostly Filipino, US-based), 30s to mid-40s, who left careers behind when they moved.
 - Working $45–60K jobs that don't match their potential; paycheck to paycheck despite stable work
