@@ -6,7 +6,7 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 ## Who Kath is (business context only)
 - Founder of Kathryn Digital Co., an attraction-marketing digital business. Website: kvconnects.com
 - Filipino-American wife and mom in New Jersey. Former public school teacher in the Philippines; moved to the US in 2016 and still works a full-time 9–5.
-- Runs the **Dual System** framework (8 steps, "Name the Shrink → Own It Then Teach It") and a community called **Heartwarmers**, with a weekly Wednesday accountability Live called **Winsday** (streams on the Facebook **Page**, in **Taglish**).
+- Runs the **Dual System** framework (8 steps, "Name the Shrink → Own It Then Teach It") and a community called **Heartwarmers**, with a weekly Wednesday accountability Live called **Winsday** (**Wednesdays at 2 PM ET**, streams on the Facebook **Page**, in **Taglish**).
 - **The Dual System in practice:** non-negotiables first (family, health, rest), then focused business hours. Kath's real hours: every evening, 8–10 PM, after dinner.
 - Her WHY: days free from stress, especially financial stress, with time to make memories with her family.
 
@@ -59,6 +59,8 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 ## Weekly rhythm
 - **4–5 pieces a week, Mon–Sat, posted after 9 PM ET.**
 - **Wednesday is Kath's day off** and Winsday day, so keep it flexible.
+  - Winsday is live at **2 PM ET**, so a pre-Live post goes up in the morning, not after 9 PM.
+  - **Wednesday is also Kath's weekly metrics check.** She reviews her numbers on her platform. If she pastes them in, the team reviews what to double down on and what to drop (see the performance review in the content engine skill).
 - Mix per week: **2 Reels, 2 photo/text posts, 1 Live.** Rotate the pillars by the shares above.
 - One timely hook per week when a trigger exists (season, holiday, year-end, news).
 - **Page wake-up phase** (the first 3 weeks after a quiet period): start with an honest, credible re-introduction post, go live weekly, reply to every comment with a question back, no lead ads until engagement returns. Measure by comments, DMs and Live viewers, not followers.
