@@ -5,49 +5,68 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 
 ## Who Kath is (business context only)
 - Founder of Kathryn Digital Co., an attraction-marketing digital business. Website: kvconnects.com
-- Filipino-American wife and mom in New Jersey. Former public school teacher in the Philippines; moved to the US in 2016 and works a corporate job.
+- Filipino-American wife and mom in New Jersey. Former public school teacher in the Philippines; moved to the US in 2016 and still works a full-time 9–5.
 - Runs the **Dual System** framework (8 steps, "Name the Shrink → Own It Then Teach It") and a community called **Heartwarmers**, with a weekly Wednesday accountability Live called **Winsday**.
+- **The Dual System in practice:** non-negotiables first (family, health, rest), then focused business hours. Kath's real hours: every evening, 8–10 PM, after dinner.
 - Her WHY: days free from stress, especially financial stress, with time to make memories with her family.
 
-## The business goal
-- KDC is a **high-ticket affiliate business**.
-- The main goal of all content is to **collect leads**, who become **buyers, then distributors**.
-- Every week of content should move people toward that, not just build likes or feelings.
+## Positioning (locked November 2026)
+- **Tagline:** Build beside, not instead of.
+- **Statement:** I help millennial moms build a digital business beside their 9–5, not instead of it, with the Dual System I'm building alongside my own full-time job.
+- **Bio:** Pinay mom in NJ 🇵🇭→🇺🇸 · Building a digital business beside my 9–5 · The Dual System · DM "BESIDE" to start
+- **Key difference:** other leaders in the company tell "I quit" stories. Kath still works her 9–5, so her proof is live and in progress.
+- "Quiet builder" is now an occasional theme only, not the lead identity.
+- Full angle bank, formats and ready hooks: `.claude/skills/kdc-content-engine/SKILL.md`.
 
-**How leads are collected**
-- **Comment a keyword → Kath DMs them.** Use one clear keyword per post (e.g. "Comment SLOW").
-- **Webinar sign-up link.** [Kath: webinar name and sign-up link]. Never invent a webinar date, title or link.
-
-**How much each channel sells**
-- **Page:** business-forward. Educational posts with a keyword CTA or the webinar link.
-- **Profile:** warm, personal Taglish with only *light* hints about the business. No hard selling.
-  - Exception: **Wednesday** (Winsday day) can carry a direct, soft invite, e.g. "DM me if you're curious what I'm building."
-
-## Positioning: credible, not oversharing
+## Credible, not oversharing
 - Kath wants to be seen as **credible**. Don't overshare her private thoughts, doubts or struggles.
 - Personal moments are fine when they serve a clear lesson or a business point. The post should leave the reader trusting her judgment, not worrying about her.
 - Avoid admissions that make her look unsure of her own business (e.g. "I was on and off with my business").
 
-## Audience: the "quiet builder"
-Immigrant moms (mostly Filipino, US-based), 30s to mid-40s, who left careers behind when they moved.
-- Working $45–60K jobs that don't match their potential; paycheck to paycheck despite stable work
-- Want to help family back home but barely have enough
-- Capable at work, still shrinking everywhere else; scared of judgment but know they're meant for more
-- Cautious with money but willing to invest in themselves; need proof from someone like them
-- Learn by watching and doing. The question they ask most: **"How do I start?"**
+## The business goal
+- KDC is a **high-ticket affiliate business**. Content attracts the right moms and starts DM conversations: **leads → buyers → distributors**.
+- **Content does the work. Mostly no CTA.** Use a soft CTA in **at most 1 of every 4 pieces**.
+- Soft CTAs:
+  - "Type BESIDE if you want to see how I fit it in." (**BESIDE** is the only keyword; it triggers the ManyChat flow.)
+  - "If you've been watching for a while and have questions, my DMs are open."
+  - On the Profile, Wednesday is the natural day for it: "DM me if you're curious what I'm building."
+- **Webinar:** the webinar and the system explain the business. [Kath: webinar name and sign-up link]. Never invent a webinar date, title or link.
+- Outreach (DM scripts, follow-ups, the paid step) lives in the Outreach Playbook, not here.
 
-**Message:** "I help women living the dual life — capable at work, still shrinking everywhere else — rebuild their self-belief the same way they built everything else: in public, through the system they own."
+**How much each channel sells**
+- **Page:** educational, credible, business-forward. Still follows the 1-in-4 CTA limit.
+- **Profile:** warm, personal Taglish with only *light* hints about the business. No hard selling.
 
-## Content pillars
-1. **System in Action** — the Dual System being used in real life
-2. **The Dual Life** — corporate job + mom + builder, the tension and the juggling
-3. **Behind the Scenes** — real process, tools, setbacks, what building actually looks like
-4. **Research & Mental Models** — books, ideas, frameworks, explained simply
+## Attraction marketing and compliance (non-negotiable)
+- **Never mention** the product, the company, income, or the paid entry fee in content.
+- No income numbers, timeframes, or luxury/lifestyle proof.
+- Don't say "no selling" or "not MLM." Don't call it a job.
+- Kath has no distributors or commissions yet. Treat that honestly as building in public ("watch me build it"). Never fake progress and never promise results.
+- Meta reviews landing pages too, so keep everything linked consistent with these rules.
+
+## Audience
+- **Wider:** millennial moms (early 30s to mid-40s) with a 9–5 who are curious about a digital business.
+- **Core voice and identity:** Pinay moms in the US, often professionals back home (teachers, nurses, office workers) now in jobs below their potential.
+- Stretched despite a stable paycheck; helps family back home; tired after work and kids; skeptical but quietly curious; a careful researcher who needs to see someone like her doing it.
+- The question they ask most: **"How do I start?"**
+
+## Content pillars (share of the week → funnel job)
+1. **System in Action** (30%) — belief: building beside a job is possible
+2. **The Dual Life** (25%) — recognition: "that's me"
+3. **Behind the Scenes** (25%) — trust: the real process, tools, evenings
+4. **Research & Mental Models** (20%) — authority: a thinking mom, not a hype account
+
+## Weekly rhythm
+- **4–5 pieces a week, Mon–Sat, posted after 9 PM ET.**
+- **Wednesday is Kath's day off** and Winsday day, so keep it flexible.
+- Mix per week: **2 Reels, 2 photo/text posts, 1 Live.** Rotate the pillars by the shares above.
+- One timely hook per week when a trigger exists (season, holiday, year-end, news).
+- **Page wake-up phase** (the first 3 weeks after a quiet period): start with an honest, credible re-introduction post, go live weekly, reply to every comment with a question back, no lead ads until engagement returns. Measure by comments, DMs and Live viewers, not followers.
 
 ## Platforms and voice
 | Channel | Voice | Purpose |
 |---|---|---|
-| Facebook **Page** | Polished English, educational | Moving toward business content that sells the webinar |
+| Facebook **Page** | Polished English, educational | Credible, business-forward content that leads to the webinar and DMs |
 | Facebook **Profile** | Taglish, intimate, personal | Relationship, reintroducing KDC to people who know her |
 | **YouTube** | Long-form, story, "junkyard of my thoughts" | Story content; source material for short clips |
 | Lives (StreamYard) | Conversational, Winsday energy | Community, trust |
@@ -64,6 +83,8 @@ Immigrant moms (mostly Filipino, US-based), 30s to mid-40s, who left careers beh
 ## What performs (from her Facebook data)
 - Photo posts and personal-story Reels beat other formats.
 - Specific, unglamorous real moments beat abstract or motivational content.
+- Talking-head Reels in real places (kitchen table at night, car after work, desk with work badge visible), captions on screen, first line calls out the audience.
+- Family moments (with humor), then-and-now visuals, and practical-value posts ("the free tools I use beside my 9–5").
 
 ## Hook method (4 steps)
 1. Start with the idea, not the hook.
@@ -91,6 +112,7 @@ Vulnerability templates Kath likes:
 | Video Editor | `.claude/agents/video-editor.md` | Turns long videos into Reel clips and CapCut edit plans |
 
 Shortcuts Kath can type: `/plan-week`, `/write-post`, `/clip-video`.
+Strategy reference for planning: the `kdc-content-engine` skill (`.claude/skills/kdc-content-engine/SKILL.md`).
 
 ## Where things go
 - `inbox/` — raw material Kath drops in (transcripts, notes, voice-memo text, video files)
