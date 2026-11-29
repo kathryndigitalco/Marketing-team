@@ -19,27 +19,40 @@
 
 ★ Why #1: It states the week's theme with quiet confidence, so she reads as someone who chose her pace, not someone explaining it.
 
-## Final caption
+## Final caption (Kath's version, Nov 29, tightened from her voice note)
 
-Hindi kailangang mabilis para maging successful.
+Slow growth isn't a bad thing.
+You can still be successful, no matter how slow your progress is.
 
-Ngayong after Thanksgiving, ang dami kong ipinagpapasalamat.
+On social media, we see other people's results.
+We compare them to our own journey.
+Sometimes we feel like giving up.
+Or we wonder if something's wrong with us.
 
-Isa na diyan ang bagong schedule ng pamilya namin. Good change siya. Lumuwag ang oras ko.
+Now, after Thanksgiving, I have a lot to be grateful for.
 
-Syempre, may adjustments dito at doon. 'Yung maliliit na pag-aayos na walang nakakakita.
+One of them is our family's new schedule.
+I have more time on my plate now.
 
-Normal 'yun. Part 'yun ng pagbuo ng buhay na gusto mo.
+On the surface, it's logistics. Practically, it's so helpful.
+But there are adjustments we don't talk about.
+The emotional part of building a life of your own.
 
-Kaya ngayong downtime, pinili ko ang family time.
+After the long weekend, I noticed something about myself.
+I stayed calm.
+No guilt. The kind I used to feel on weekends when I didn't feel productive.
 
-Kalmado ako. Sigurado ako na tama ang mga desisyon ko para sa pamilya namin ngayon.
+Now I know I made the right decision for our family.
+And with the extra time, I'm still building something.
 
-At 'yung extra oras, napupunta rin sa something I'm building. Steady lang.
+To my fellow working moms: you can be successful and slow.
+You'll get there. And that's something to be proud of.
 
-Para sa mga kapwa ko working moms: you can be successful and slow.
+Keep your head in the game.
+Do the work consistently. Don't give up.
+You'll get there eventually.
 
-Ikaw, ano ang ipinagpapasalamat mo this year? Share mo sa comments. Kahit maliit, kasama 'yan.
+How about you? What are you grateful for this year?
 
 ## Self-check
 - [x] Only Kath's real experience (her Nov 28 answers). No invented Thanksgiving details, people, or scenes.
