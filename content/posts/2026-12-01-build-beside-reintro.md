@@ -21,37 +21,42 @@
 
 ★ Why #1: It greets old and new followers at once and opens a real "how does she fit it in?" question, without hinting at any absence.
 
-## Final caption
+## Final caption (Kath's edited version, Nov 29)
 
-Whether you're new here or you've known me for years: I still work a full-time 9–5. Here's what I build after dinner.
+Whether you're new here or you've known me for years: I still work a full-time 9–5.
+
+Here's what's making me busy 😅.
 
 I'm Kath. A Pinay mom in New Jersey.
+Back home in the Philippines, I was a public school teacher. I moved to the US in 2016.
 
-Back home in the Philippines, I was a public school teacher.
-I moved to the US in 2016.
-Today I still work a full-time job.
+Today I still work a full-time job. And beside it, I'm building a digital business. Not instead of it.
 
-And beside it, I'm building a digital business. Not instead of it.
+I have my non-negotiables and they have to come first, ofc: family, health, rest. Then the business gets focused hours. 8 to 10 PM, after dinner (or during the in-betweens, iykyk).
 
 I call it the Dual System.
 
-Non-negotiables come first: family, health, rest.
-Then the business gets focused hours. 8 to 10 PM, after dinner.
-
 This year, I kept doing the groundwork.
+
 I researched the business steadily.
+
 I worked on my mindset, on purpose.
 
-That's the pace. Slow by choice.
+The pace is slow by choice.
+
 The paycheck stays. My family comes first.
+
 The business gets steady hours every evening.
 
 You can be successful and slow.
 
 This Page is for moms with a 9–5 who are curious about building something beside it.
+
 It's not for anyone looking for fast money or a shortcut.
 
-So tell me: what would you build with two quiet hours a night?
+How 'bout you?
+
+What would you build with two quiet hours a night?
 
 ## Self-check
 - [x] Only Kath's real facts (Pinay mom in NJ, former public school teacher in PH, US since 2016, full-time 9–5, Dual System, non-negotiables, 8–10 PM, research + mindset this year)
