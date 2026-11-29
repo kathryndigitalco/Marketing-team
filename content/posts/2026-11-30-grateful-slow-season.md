@@ -15,7 +15,7 @@
 
 1. **Contrarian** ★: "Hindi kailangang mabilis para maging successful."
 2. **Vulnerability (light):** "Walang nagkukuwento tungkol sa part ng pagpapalit ng schedule na hindi nakikita."
-3. **Curiosity:** "Nagpalit ako ng work schedule. Ito ang ginawa ko sa extra time."
+3. **Curiosity:** "Nag-iba ang schedule ng pamilya namin. Ito ang ginawa ko sa extra time."
 
 ★ Why #1: It states the week's theme with quiet confidence, so she reads as someone who chose her pace, not someone explaining it.
 
@@ -25,7 +25,7 @@ Hindi kailangang mabilis para maging successful.
 
 Ngayong after Thanksgiving, ang dami kong ipinagpapasalamat.
 
-Isa na diyan ang bagong work schedule ko. Good change siya. Lumuwag ang oras ko.
+Isa na diyan ang bagong schedule ng pamilya namin. Good change siya. Lumuwag ang oras ko.
 
 Syempre, may adjustments dito at doon. 'Yung maliliit na pag-aayos na walang nakakakita.
 

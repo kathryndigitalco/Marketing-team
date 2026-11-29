@@ -6,7 +6,7 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 ## Who Kath is (business context only)
 - Founder of Kathryn Digital Co., an attraction-marketing digital business. Website: kvconnects.com
 - Filipino-American wife and mom in New Jersey. Former public school teacher in the Philippines; moved to the US in 2016 and still works a full-time 9–5.
-- Runs the **Dual System** framework (8 steps, "Name the Shrink → Own It Then Teach It") and a community called **Heartwarmers**, with a weekly Wednesday accountability Live called **Winsday**.
+- Runs the **Dual System** framework (8 steps, "Name the Shrink → Own It Then Teach It") and a community called **Heartwarmers**, with a weekly Wednesday accountability Live called **Winsday** (streams on the Facebook **Page**, in **Taglish**).
 - **The Dual System in practice:** non-negotiables first (family, health, rest), then focused business hours. Kath's real hours: every evening, 8–10 PM, after dinner.
 - Her WHY: days free from stress, especially financial stress, with time to make memories with her family.
 
@@ -27,7 +27,7 @@ Every teammate reads this file first. Follow it over any generic marketing advic
 - KDC is a **high-ticket affiliate business**. Content attracts the right moms and starts DM conversations: **leads → buyers → distributors**.
 - **Content does the work. Mostly no CTA.** Use a soft CTA in **at most 1 of every 4 pieces**.
 - Soft CTAs:
-  - "Type BESIDE if you want to see how I fit it in." (**BESIDE** is the only keyword; it triggers the ManyChat flow.)
+  - "Type BESIDE if you want to see how I fit it in." (**BESIDE** is the only keyword. Kath has no ManyChat yet, so BESIDE DMs are answered by hand or by a Meta Business Suite automated response.)
   - "If you've been watching for a while and have questions, my DMs are open."
   - On the Profile, Wednesday is the natural day for it: "DM me if you're curious what I'm building."
 - **Webinar:** the webinar and the system explain the business. [Kath: webinar name and sign-up link]. Never invent a webinar date, title or link.
