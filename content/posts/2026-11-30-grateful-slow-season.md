@@ -7,7 +7,7 @@
 **CTA:** Soft engagement only (comment what you're grateful for). Light KDC hint, no keyword, no link.
 
 ## Questions for Kath
-- [Kath: photo] Which photo from the long weekend feels true? Family, the table, a quiet moment. Nothing staged. The caption doesn't describe the photo, so any true one fits.
+- **Photo (decided):** Kath in Vietnam, last year. Credited at the end of the caption with 📸.
 - [Kath: KDC line] Is this how you want to mention KDC? "At 'yung extra oras, napupunta rin sa something I'm building. Steady lang." Reword it if it doesn't sound like you.
 - [Kath: quick read-through] Does the Tagalog sound like you? Change any line that doesn't.
 
@@ -53,6 +53,8 @@ Do the work consistently. Don't give up.
 You'll get there eventually.
 
 How about you? What are you grateful for this year?
+
+📸 Me in Vietnam, last year
 
 ## Self-check
 - [x] Only Kath's real experience (her Nov 28 answers). No invented Thanksgiving details, people, or scenes.
