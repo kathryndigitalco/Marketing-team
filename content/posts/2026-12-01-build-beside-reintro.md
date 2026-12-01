@@ -2,11 +2,11 @@
 
 **Channel:** Facebook Page (polished English, educational)
 **Pillar:** System in Action
-**Format:** Photo + text post
+**Format:** FINAL = 8-slide carousel (see "Carousel version" below). The other versions are kept for reference.
 **Post time:** After 9 PM ET
 **Phase:** Page wake-up phase, week 1 (re-introduction)
 **Theme of the week:** You can be successful and slow. Build beside, not instead of.
-**Angle (rewrite, Dec 1):** Teacher then, student now. Kept away from "slow" (Monday covers it) and from the "two options" angle (Saturday's Reel uses it).
+**Angle (rewrite, Dec 1):** Teacher then, student now. Kept away from "slow" (Monday covers it) The carousel uses "two options" on slide 4; Saturday no longer does.
 **CTA:** None. No keyword, no link. The closing question is for comments only.
 
 ## Questions for Kath
