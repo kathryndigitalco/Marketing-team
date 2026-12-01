@@ -203,3 +203,36 @@ How 'bout you? What did you do back home, or before the job you have now?
 - **"Old teacher habit: learn it well first"** is still the Copywriter's line. Keep or cut.
 
 **Caption under the Reel:** same as the Reel script caption above.
+
+---
+
+## Carousel version (Dec 1, from the story arc)
+**Format:** 8 slides, 4:5 (1080×1350). **Channel:** Page. **CTA:** none, closing question only.
+**Look:** one real photo as the slide 1 background, plain text slides after. Big text, lots of space.
+
+| Slide | Text | Visual idea |
+|---|---|---|
+| 1 (hook) | **I used to be the teacher.** | Old classroom photo, or you at the kitchen table at night |
+| 2 | Back home in the Philippines, I taught public school. | Plain slide, or chalkboard texture |
+| 3 | In 2016, we moved to the US. I started over with a full-time 9–5. | Plain slide 🇵🇭→🇺🇸 |
+| 4 ⚑ | For a while, I thought there were only two options: keep the job, or quit it. | Plain slide |
+| 5 | This year, I became the student again. 😅 I studied the business. I worked on my mindset. | Notebook / notes photo (no company name visible) |
+| 6 | Now I'm building a digital business beside my 9–5. Not instead of it. | Laptop open after dinner |
+| 7 | Non-negotiables first: family, health, rest. Then 8 to 10 PM, after dinner. | Clock at 8:00 PM, or a family moment |
+| 8 | For moms with a 9–5 who are curious about building beside it. **What did you do back home?** 👇 | You, smiling, or the lamp on at the table |
+
+**Caption under the carousel:**
+
+I used to be the teacher. Now I'm the student again. 😅
+
+Back home in the Philippines, I taught public school. In 2016, we moved to the US, and I started over with a full-time 9–5.
+
+Today, I'm building a digital business beside it. Not instead of it.
+
+Non-negotiables first: family, health, rest. Then 8 to 10 PM, after dinner. Or the in-betweens, iykyk.
+
+This Page is for moms with a 9–5 who are curious about building something beside it. It's not for anyone looking for fast money or a shortcut.
+
+How 'bout you? What did you do back home, or before the job you have now?
+
+**Check:** ⚑ slide 4 ("I thought there were only two options") is the same line to confirm as in the voiceover v2. If it wasn't your belief, change it to "Most people think there are only two options." The blog / online-selling line is left out of the carousel to keep it confident.
