@@ -159,3 +159,23 @@ This Page is for moms with a 9–5 who are curious about building something besi
 How 'bout you? What did you do back home, or before the job you have now?
 
 **Filming tips (phone):** Prop the phone at eye level, face a lamp or window, one take per beat is fine. In CapCut: trim pauses between beats → Auto captions → add the on-screen lines → export 1080p.
+
+---
+
+## Voiceover script (Dec 1) — Kath records the audio, B-roll on screen
+**Format:** Voiceover Reel, ~45s, vertical. Record the voice on your phone (Voice Memos or straight into CapCut), then lay it over B-roll. No talking head needed.
+**Voice:** Kath's own speaking style: relaxed, conversational, "ofc", "iykyk", "How 'bout you?"
+**Channel:** Page. **CTA:** none, closing question for comments.
+
+| Time | Voiceover (say it like you're talking to a friend) | Shot on screen | On-screen text |
+|---|---|---|---|
+| 0–4s | "So, back home in the Philippines, I was a public school teacher. Now? I'm the student again." 😅 | [Kath: old classroom photo, if sharing] or your notebook open on the table | Teacher back home. Student again. 😅 |
+| 4–12s | "I'm Kath. Pinay mom here in New Jersey. Moved in 2016. And yes, I still work my full-time 9–5." | Work bag / badge by the door, or you walking in after work | Pinay mom in NJ 🇵🇭→🇺🇸 · still working my 9–5 |
+| 12–22s | "But beside it, I'm building a digital business. Beside it, not instead of it." | Laptop opening on the kitchen table after dinner | Beside it. Not instead of it. |
+| 22–32s | "My non-negotiables come first, ofc. Family, health, rest. Then the business gets my 8 to 10 PM, after dinner. Or the in-betweens, iykyk." | Family moment (dishes, kids' stuff, no faces needed) → clock or phone at 8:00 PM | Non-negotiables first. Then 8–10 PM. |
+| 32–40s | "This year was all groundwork for me. Studying the business. Working on my mindset. Old teacher habit, I guess. Learn it well first." | Hands writing notes, scrolling a lesson (no company name visible) | This year = groundwork. |
+| 40–46s | "So if you're a mom with a 9–5 and you're curious about building something beside it, this is for you. How 'bout you? What did you do back home?" | You at the table, smiling at the camera or turning off the lamp | What did you do back home? 👇 |
+
+**Recording tips:** Read it twice out loud first, then record in a quiet room, phone 6 inches from your mouth. Change any word that doesn't sound like you; your natural phrasing beats the script.
+**CapCut:** import clips → add your voice recording → trim each clip to match the line → Auto captions → add on-screen text → export 1080p.
+**Caption under the Reel:** same as the Reel script caption above.
