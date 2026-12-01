@@ -105,3 +105,57 @@ What would you build with two quiet hours a night?
 - [x] Says who the Page is for and not for
 - [x] No CTA; ends with a comment question
 - About 165 words.
+
+---
+
+## Reel script (Dec 1, from the rewrite)
+**Format:** Talking-head Reel, 45–55s, vertical. Filmed at the kitchen table at night (or desk with work badge visible). Captions on screen.
+**Channel:** Page. **CTA:** none, just the closing question for comments.
+
+```
+HOOK (0–3s)
+  Say: "Back home in the Philippines, I was a public school teacher. Now? I'm the student again."
+  On-screen: Teacher back home. Student again. 😅
+
+BEAT 1 (3–15s)
+  Say: "Hi, I'm Kath. Pinay mom in New Jersey. I moved here in 2016.
+        And I still work a full-time 9–5."
+  On-screen: Pinay mom in NJ 🇵🇭→🇺🇸 · still working my 9–5
+
+BEAT 2 (15–35s)
+  Say: "Beside it, I'm building a digital business. Beside it, not instead of it.
+        I call it the Dual System. Non-negotiables first: family, health, rest.
+        Then the business gets 8 to 10 PM, after dinner. Or the in-betweens, iykyk."
+  On-screen: Non-negotiables first. Then 8–10 PM.
+
+LANDING (35–48s)
+  Say: "This year was groundwork. I studied the business. I worked on my mindset.
+        Old teacher habit: learn it well first."
+  On-screen: This year = groundwork.
+
+CTA (last 5–7s)
+  Say: "If you're a mom with a 9–5 who's curious about building beside it, this Page is for you.
+        So tell me: what did you do back home?"
+  On-screen: What did you do back home? 👇
+
+B-ROLL IDEAS (optional, cut over Beats 2–3)
+  - Laptop opening on the kitchen table after dinner
+  - Clock or phone showing 8:00 PM
+  - Work badge / work bag by the door
+  - Notebook with notes from studying the business (no company name visible)
+  - [Kath: an old classroom photo from back home, if you want to share one]
+```
+
+**Post caption (goes under the Reel):**
+
+Teacher back home. Student again. 😅
+
+I still work a full-time 9–5. Beside it, I'm building a digital business. Not instead of it.
+
+Non-negotiables first: family, health, rest. Then 8 to 10 PM, after dinner.
+
+This Page is for moms with a 9–5 who are curious about building something beside it. It's not for anyone looking for fast money or a shortcut.
+
+How 'bout you? What did you do back home, or before the job you have now?
+
+**Filming tips (phone):** Prop the phone at eye level, face a lamp or window, one take per beat is fine. In CapCut: trim pauses between beats → Auto captions → add the on-screen lines → export 1080p.
