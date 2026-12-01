@@ -179,3 +179,27 @@ How 'bout you? What did you do back home, or before the job you have now?
 **Recording tips:** Read it twice out loud first, then record in a quiet room, phone 6 inches from your mouth. Change any word that doesn't sound like you; your natural phrasing beats the script.
 **CapCut:** import clips → add your voice recording → trim each clip to match the line → Auto captions → add on-screen text → export 1080p.
 **Caption under the Reel:** same as the Reel script caption above.
+
+---
+
+## Voiceover script v2: with story arc (Dec 1)
+**Arc:** who I was → what changed → what I believed → the turn → where I am now → question.
+**Length:** ~55s. **Channel:** Page. **CTA:** none, closing question only.
+**Check before recording:** lines marked ⚑ come from your angle bank (`.claude/skills/kdc-content-engine/SKILL.md`), not from this week's chat. Confirm they're true for you, or cut them.
+
+| Arc | Time | You say | Shot on screen | On-screen text |
+|---|---|---|---|---|
+| **Who I was** | 0–6s | "Back home in the Philippines, I was a public school teacher. I was the one in front of the class." | Old classroom photo, or a chalkboard / notebook | I used to be the teacher. |
+| **What changed** | 6–14s | "Then in 2016, we moved to the US. New country. Started over. And I took a full-time 9–5." | Airport / old move photo, or work bag by the door | 2016. New country. Started over. |
+| **What I believed** ⚑ | 14–24s | "For a while, I thought there were only two options. Keep the job. Or quit it to build something of my own. I tried a blog. I tried selling online." | Scrolling old photos, or a closed laptop | Only two options… right? |
+| **The turn** | 24–36s | "This year, I did it differently. I became the student again. 😅 I studied the business, steadily. I worked on my mindset, on purpose. Old teacher habit: learn it well first." | Hands taking notes, laptop open at night (no company name visible) | Student again. Groundwork first. |
+| **Where I am now** | 36–48s | "Now I'm building a digital business beside my 9–5. Not instead of it. Non-negotiables first, ofc: family, health, rest. Then 8 to 10 PM, after dinner. Or the in-betweens, iykyk." | Family moment → clock at 8:00 PM → laptop open | Beside it. Not instead of it. |
+| **Question** | 48–55s | "So if you're a mom with a 9–5 and you're curious about building beside it, this is for you. How 'bout you? What did you do back home?" | You at the table, smiling, or turning off the lamp | What did you do back home? 👇 |
+
+**Questions for Kath (v2):**
+- ⚑ **"I thought there were only two options"**: was that really your belief before? If not, change it to "Most people think there are only two options."
+- ⚑ **"I tried a blog. I tried selling online."**: from your angle bank. Keep it, or cut it if you'd rather not bring up past attempts on a re-introduction.
+- **"I was the one in front of the class"** and **"Started over"**: do these feel true to you?
+- **"Old teacher habit: learn it well first"** is still the Copywriter's line. Keep or cut.
+
+**Caption under the Reel:** same as the Reel script caption above.
